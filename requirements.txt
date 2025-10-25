@@ -1,0 +1,6 @@
+fastapi
+boto3
+pandas
+mangum
+cachetools
+openpyxl
